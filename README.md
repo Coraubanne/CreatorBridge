@@ -4,15 +4,15 @@ Importez les vidéos de ClipFlow et les captures de Capture8K dans le panneau **
 
 **[Guide d’utilisation et d’intégration](docs/GUIDE.md)** · [Dernière version](https://github.com/Coraubanne/CreatorBridge/releases/latest) · [English](README.en.md)
 
-macOS · Premiere Pro 25.6+
+Premiere Pro 25.6+ · macOS et Windows via Creative Cloud
 
 ## Utiliser Creator Bridge
 
-1. Installez [ClipFlow](https://github.com/Coraubanne/clipflow) ou [Capture8K](https://github.com/Coraubanne/Capture8K). Les deux distributions incluent Creator Bridge.
+1. Installez [ClipFlow](https://github.com/Coraubanne/clipflow) ou [Capture8K](https://github.com/Coraubanne/Capture8K). Sur macOS, les deux distributions incluent Creator Bridge. Sur Windows, installez le CCX depuis la page de la dernière version pour l’utiliser avec Capture8K.
 2. Ouvrez un projet **enregistré** dans Premiere Pro, puis ouvrez **Fenêtre → Plug-ins UXP → Creator Bridge**.
-3. Choisissez **Premiere Pro** comme destination dans ClipFlow ou Capture8K, puis lancez le téléchargement ou la capture. L’application enregistre le fichier sur le Mac et Creator Bridge l’importe dans le panneau Projet.
+3. Choisissez **Premiere Pro** comme destination dans ClipFlow ou Capture8K, puis lancez le téléchargement ou la capture. L’application enregistre le fichier sur l’ordinateur et Creator Bridge l’importe dans le panneau Projet.
 
-Creator Bridge traite les demandes localement. Les deux applications partagent la même installation du panneau sur un compte macOS.
+Creator Bridge traite les demandes localement. Sur macOS, les deux applications partagent la même installation sur un compte utilisateur.
 
 ## Mettre à jour
 

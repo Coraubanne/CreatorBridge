@@ -5,7 +5,7 @@ const fs = require("fs");
 const IMPORTS_DIRECTORY = "plugin-data:/Imports";
 const RESULTS_DIRECTORY = "plugin-data:/Results";
 const ACTIVE_PROJECT_PATH = "plugin-data:/active-project.json";
-const BRIDGE_VERSION = "1.2.1";
+const BRIDGE_VERSION = "1.2.2";
 const RELEASES_URL = "https://api.github.com/repos/Coraubanne/CreatorBridge/releases/latest";
 const RELEASE_PAGE = "https://github.com/Coraubanne/CreatorBridge/releases/tag/";
 const SEMVER = /^v?(0|[1-9]\d{0,7})\.(0|[1-9]\d{0,7})\.(0|[1-9]\d{0,7})$/;
@@ -107,7 +107,7 @@ async function writeJson(target, payload) {
 }
 
 function childPath(directory, name) { return `${directory.replace(/\/$/, "")}/${name}`; }
-function fileStem(value) { return String(value).split("/").pop().replace(/\.json$/i, ""); }
+function fileStem(value) { return normalizedPath(value).split("/").pop().replace(/\.json$/i, ""); }
 function normalizedPath(value) { return String(value || "").replace(/\\/g, "/").replace(/\/+$/, ""); }
 function samePath(first, second) { return normalizedPath(first) === normalizedPath(second); }
 function producerName(job) {

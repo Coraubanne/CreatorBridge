@@ -82,3 +82,10 @@ test("keeps the last import visible for its project and clears it for another pr
   vm.runInContext("setProject('ready', 'Connecté', 'Projet B', '/B.prproj');", panel.context);
   assert.equal(panel.get("import-card").style.display, "none");
 });
+
+test("shows a filename without its directory on Windows or macOS", () => {
+  const panel = loadPanel(() => { throw new Error("Unexpected network request"); });
+  const stem = vm.runInContext("fileStem", panel.context);
+  assert.equal(stem(String.raw`C:\\Montage\\Projet.prproj`), "Projet.prproj");
+  assert.equal(stem("/Montage/Projet.prproj"), "Projet.prproj");
+});
